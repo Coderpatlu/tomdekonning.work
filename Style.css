@@ -25,7 +25,7 @@ body {
 }
 
 html {
-  scroll-behavior: auto;
+  scroll-behavior: smooth;
 }
 
 body {
@@ -73,32 +73,22 @@ header h1 {
   font-family: "Style";
   font-style: italic;
 }
-.img-pin {
+.img-card {
+  height: 95vh;
+  width: 35vw;
   position: absolute;
   top: -10%;
   left: 25%;
-  width: 35vw;
-  height: 95vh;
   z-index: -1;
   pointer-events: none;
-}
-
-.img-card {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
+  box-shadow: rgba(49, 49, 49, 0.24) 0px 3px 8px;
   border-radius: 14px;
-  background: #232323;
-  box-shadow: rgba(49, 49, 49, 0.24) 0 3px 8px;
-  transform-origin: center center;
-  will-change: transform;
+  overflow: hidden;
+  background-color: #232323;
 }
-
 .img-card img {
-  display: block;
-  width: 100%;
   height: 100%;
+  width: 100%;
   object-fit: cover;
   filter: saturate(0.78) contrast(1.05);
 }
@@ -690,7 +680,7 @@ button:focus-visible {
     height: clamp(420px, 55vw, 600px);
     flex: none;
   }
-  .img-pin {
+  .img-card {
     width: 58vw;
     height: 72vh;
     left: 21vw;
@@ -748,7 +738,7 @@ button:focus-visible {
   .hero-head p {
     max-width: 210px;
   }
-  .img-pin {
+  .img-card {
     width: 72vw;
     height: 58vh;
     left: 14vw;
