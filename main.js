@@ -1,4 +1,4 @@
-check the img is not smooth with scrolling gsap.registerPlugin(ScrollTrigger);
+gsap.registerPlugin(ScrollTrigger);
 
 const scrollContainer = document.querySelector("[data-scroll-container]");
 const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
